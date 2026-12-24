@@ -78,9 +78,13 @@ redirect_from:
   <div class="rss-board__bar"><span class="dot"></span> What I am doing</div>
   <!-- To add an update: copy a <li> line, change the date and text. Newest goes on top. -->
   <ul class="rss-board__feed">
-    <li><span class="date">2026-07</span><span class="item">Presenting a contributed talk at the <strong>SIAM Conference on the Life Sciences (LS26)</strong> and a poster at the <strong>SIAM Annual Meeting (AN26)</strong>.</span></li>
-    <li><span class="date">2026-06</span><span class="item">Selected to attend the <strong>Graduate Student Mathematical Modeling Camp (GSMMC)</strong> and <strong>Mathematical Problems in Industry (MPI) Workshop</strong> at Drexel University.</span></li>
-    <li><span class="date">2026-06</span><span class="item">Attending the <strong>Stochastic Dynamics in Biology Summer School 2026</strong>.</span></li>
+    <li><span class="date">2027-02</span><span class="item">Upcoming: minisymposium talk at the <strong>SIAM Conference on Computational Science and Engineering (CSE27)</strong>, Pittsburgh.</span></li>
+    <li><span class="date">2026-11</span><span class="item">Gave invited talks at the <strong>University of Pittsburgh</strong> and <strong>Sam Houston State University</strong>.</span></li>
+    <li><span class="date">2026-10</span><span class="item">Gave a minisymposium talk at the <strong>SIAM Texas-Louisiana Section</strong> annual meeting, Dallas.</span></li>
+    <li><span class="date">2026-09</span><span class="item">Paper published in the <a href="https://doi.org/10.1098/rsif.2026.0040">Journal of the Royal Society Interface</a>.</span></li>
+    <li><span class="date">2026-07</span><span class="item">Presented a contributed talk at the <strong>SIAM Conference on the Life Sciences (LS26)</strong> and a poster at the <strong>SIAM Annual Meeting (AN26)</strong>.</span></li>
+    <li><span class="date">2026-06</span><span class="item">Attended the <strong>Graduate Student Mathematical Modeling Camp</strong> at the University of Delaware and the <strong>Mathematical Problems in Industry Workshop</strong> at Drexel University.</span></li>
+    <li><span class="date">2026-06</span><span class="item">Attended the <strong>Stochastic Dynamics in Biology Summer School 2026</strong>.</span></li>
     <li><span class="date">2026-05</span><span class="item">Paper accepted at the <strong>Journal of the Royal Society Interface</strong>.</span></li>
     <li><span class="date">2025-09</span><span class="item">Began term as <strong>Vice President</strong>, AMS Student Chapter, University of Houston.</span></li>
   </ul>
@@ -88,7 +92,9 @@ redirect_from:
 
 <div class="about-text" markdown="1">
 
-I am a Ph.D. candidate in Applied Mathematics at the University of Houston, driven by a curiosity about how complex systems organize, adapt, and regulate themselves. My work lies at the intersection of probability, computation, and biology, where I develop mathematically grounded models for stochastic systems and data-driven inference. I am particularly interested in Bayesian methods, reinforcement learning for scientific computing, and the emerging area of biocomputing — exploring how biological systems can inform new computational paradigms.
+I am a PhD candidate in Applied Mathematics at the University of Houston. I develop Bayesian methods for learning how genes regulate one another from noisy expression data, and reinforcement learning methods that make Bayesian computation more efficient. I am also interested in biocomputing, which explores how biological systems can inspire new ways to compute.
+
+I expect to finish my PhD in May 2027 and am interested in research positions in computational biology and Bayesian computation.
 
 My research spans two main directions.
 
