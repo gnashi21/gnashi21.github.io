@@ -50,6 +50,7 @@ redirect_from:
 </style>
 
 <div class="cv" markdown="0">
+
 <p><a href="/files/Anshi_Gupta_CV.pdf">Download my CV (PDF)</a></p>
 
 <h2>Education</h2>
@@ -68,7 +69,7 @@ redirect_from:
 <div class="entry"><span class="where">Institute for Basic Science (IBS)</span><span class="when">Jun – Aug 2025</span></div>
 <p class="role">Research Intern &middot; Daejeon, South Korea</p>
 <ul class="desc">
-  <li>Designed and implemented novel reinforcement-learning algorithms to adaptively tune HMC hyper-parameters (step size, target acceptance rate) for 5–100 dimensional Bayesian posterior sampling.</li>
+  <li>Designed and implemented novel reinforcement-learning algorithms to adaptively tune HMC hyper-parameters (step size, target acceptance rate) for 5–75 dimensional Bayesian posterior sampling.</li>
   <li>Benchmarked the adaptive sampler against standard HMC and NUTS baselines in Python.</li>
   <li>Validated performance on the PosteriorDB benchmark across diverse Bayesian models and posterior geometries.</li>
 </ul>
@@ -77,7 +78,8 @@ redirect_from:
 <p class="role">Graduate Research Assistant &middot; Houston, TX</p>
 <ul class="desc">
   <li><span class="lead">Gene Regulatory Network inference —</span> Developed a Bayesian framework for small-scale GRNs (1–4 genes) using the Chemical Langevin Equation, inferring regulatory interactions, kinetic parameters, and feedback topology from stochastic steady-state gene expression.</li>
-  <li><span class="lead">RL-driven adaptive Hamiltonian Monte Carlo —</span> Developing a curriculum-based reinforcement-learning framework to tune HMC sampling parameters; formalized hyper-parameter adaptation as a Markov Decision Process with rewards based on negative log posterior, entropy, and effective squared jump distance.</li>
+  <li><span class="lead">RL-driven adaptive Hamiltonian Monte Carlo —</span> Developing a curriculum-based reinforcement-learning framework to tune HMC sampling parameters; formalized hyper-parameter adaptation as a Markov Decision Process with rewards based on negative log posterior, entropy, and expected squared jump distance.</li>
+  <li><span class="lead">Plasmid inheritance and transport —</span> Derived a two-compartment stochastic model of bacterial plasmid clustering and transport, showing how copy number and cluster architecture jointly set inheritance timescales.</li>
   <li><span class="lead">Biocomputing —</span> Developing mathematical and stochastic models for an ongoing biocomputing project, supporting biologically grounded simulations and downstream computational analysis.</li>
 </ul>
 
@@ -114,10 +116,43 @@ redirect_from:
 <div class="entry"><span class="where">University of Houston</span><span class="when">Fall 2022 – Present</span></div>
 <p class="role">Graduate Teaching Assistant &middot; Houston, TX</p>
 <ul class="desc">
-  <li>Courses: Calculus, Graph Theory, Statistics for Data Science, Numerical Methods.</li>
+  <li>Courses: Calculus, Graph Theory, Statistics for Data Science, Statistical Data Mining, Numerical Methods.</li>
 </ul>
 
+<h2>Talks &amp; Posters</h2>
+
+<div class="entry"><span class="where">SIAM Conference on Computational Science and Engineering (CSE27), Pittsburgh, PA</span><span class="when">Feb 2027</span></div>
+<p class="role">Minisymposium talk (scheduled): Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">Sam Houston State University, Undergraduate Colloquium</span><span class="when">Nov 2026</span></div>
+<p class="role">Invited talk: Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">University of Pittsburgh, AWM Student Seminar</span><span class="when">Nov 2026</span></div>
+<p class="role">Invited talk: Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">SIAM Texas-Louisiana Section Annual Meeting, Dallas, TX</span><span class="when">Oct 2026</span></div>
+<p class="role">Minisymposium talk: Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">Finding Your Inner Modeler (FYIM), Irvine, CA</span><span class="when">Aug 2026</span></div>
+<p class="role">Poster: Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">SIAM Conference on the Life Sciences (LS26), Cleveland, OH</span><span class="when">Jul 2026</span></div>
+<p class="role">Contributed talk: Bayesian Inference of Gene Regulatory Networks at Stochastic Steady State</p>
+
+<div class="entry"><span class="where">SIAM Annual Meeting (AN26), Cleveland, OH</span><span class="when">Jul 2026</span></div>
+<p class="role">Poster: Curriculum-Based Reinforcement Learning for Adaptive Hyperparameter Tuning in Hamiltonian Monte Carlo</p>
+
+<h2>Workshops</h2>
+
+<div class="entry"><span class="where">SIAM Mathematical Problems in Industry Workshop, Drexel University</span><span class="when">Summer 2026</span></div>
+
+<div class="entry"><span class="where">SIAM Graduate Student Mathematical Modeling Camp, University of Delaware</span><span class="when">Summer 2026</span></div>
+
+<div class="entry"><span class="where">Stochastic Summer School, Texas A&amp;M University</span><span class="when">Summer 2026</span></div>
+
 <h2>Awards</h2>
+
+<div class="entry"><span class="where">Travel Award, SIAM Conference on the Life Sciences (LS26)</span><span class="when">2026</span></div>
 
 <div class="entry"><span class="where">Graduate Tuition Fellowship, University of Houston</span><span class="when">2022 – Present</span></div>
 <p class="role">Competitive merit-based funding for doctoral researchers</p>
