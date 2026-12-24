@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Anshi Gupta"
 title_separator          : "-"
 name                     : &name "Anshi Gupta"
-description              : &description "Phd Candidate"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Anshi Gupta, applied mathematician working on Bayesian inference, gene regulatory networks and reinforcement learning for MCMC."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://anshigupta.com # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -27,7 +27,7 @@ author:
   name             : "Anshi Gupta"
   pronouns         : # example: "she/her"  
   bio              : "PhD Candidate in Applied Mathematics"
-  location         : "Houston, Texas"
+  location         : "United States"
   employer         : "University of Houston"
   uri              : #
   email            : "agupta57@cougarnet.uh.edu" 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "anshi-gupta-881295116/"
+  linkedin         : "anshigupta21/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -87,7 +87,9 @@ publication_category:
   # books:
   #   title: 'Books'
   manuscripts:
-    title: 'Pre-Print / Journal Articles'    
+    title: 'Journal Articles'
+  preprints:
+    title: 'Preprints'
   # conferences:
     # title: 'Conference Papers'
   # journal_articles:
