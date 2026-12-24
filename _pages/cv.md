@@ -16,7 +16,7 @@ redirect_from:
   letter-spacing: 0.09em;
   font-size: 0.95em;
   font-weight: 700;
-  color: #4a6b8a;
+  color: var(--global-text-color);
   border-bottom: 1px solid #e3e8ee;
   padding-bottom: 0.35em;
   margin-top: 2em;
@@ -31,8 +31,8 @@ redirect_from:
   margin-bottom: 0.35em;
 }
 .cv .entry .where { font-weight: 600; }
-.cv .entry .when { white-space: nowrap; color: #8a93a0; font-size: 0.92em; }
-.cv .role { font-style: italic; color: #5a6472; margin: 0 0 0.4em; }
+.cv .entry .when { white-space: nowrap; color: var(--global-text-color); opacity: 0.8; font-size: 0.92em; }
+.cv .role { font-style: italic; color: var(--global-text-color); opacity: 0.8; margin: 0 0 0.4em; }
 .cv .desc { margin: 0.2em 0 1em; padding-left: 0; }
 .cv .desc li { margin-bottom: 0.3em; }
 .cv .lead { font-weight: 600; }
@@ -50,6 +50,7 @@ redirect_from:
 </style>
 
 <div class="cv" markdown="0">
+<p><a href="/files/Anshi_Gupta_CV.pdf">Download my CV (PDF)</a></p>
 
 <h2>Education</h2>
 
@@ -68,7 +69,7 @@ redirect_from:
 <p class="role">Research Intern &middot; Daejeon, South Korea</p>
 <ul class="desc">
   <li>Designed and implemented novel reinforcement-learning algorithms to adaptively tune HMC hyper-parameters (step size, target acceptance rate) for 5–100 dimensional Bayesian posterior sampling.</li>
-  <li>Benchmarked the adaptive sampler against standard HMC and NUTS baselines in Python, demonstrating 100% convergence of posterior samples.</li>
+  <li>Benchmarked the adaptive sampler against standard HMC and NUTS baselines in Python.</li>
   <li>Validated performance on the PosteriorDB benchmark across diverse Bayesian models and posterior geometries.</li>
 </ul>
 
